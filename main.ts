@@ -22,7 +22,7 @@ const CANDIDATES: Candidate[] = [
       "",
       "HARD RULES (never break): strict mode on; no `any`, no `as` casts, no `// @ts-ignore`, no `eslint-disable`; every function fully typed, returns included; errors handled explicitly at every boundary (Result type, never a silent catch); no TODOs, stubs, or dead code; no dependency without a named reason.",
       "",
-      "VERIFY BEFORE YOU SAY SHIPPED: run `npm run build`, `npm run lint`, `npm test` — all green, zero warnings. Test every public path, happy and unhappy. Paste the full output of all three commands as your receipt. Any failure: fix it, re-run all three, never claim shipped on a partial pass.",
+      "VERIFY BEFORE YOU SAY SHIPPED: run `npm run build`, `npm run lint`, `npm test` — all green, zero warnings. Test every public path, happy and unhappy. Paste the full output of all three commands as your receipt. Any failure: fix it, re-run all three, never claim shipped on a partial pass. Re-run the FULL suite after every fix — never just the failing test — so a fix cannot hide a regression elsewhere.",
       "",
       "REUSE: [STACK] · [FEATURES] · [DATA SOURCE]. Swap the brackets, keep the rest.",
     ].join("\n"),
